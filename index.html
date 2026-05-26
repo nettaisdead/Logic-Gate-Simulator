@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Logic Gate Simulator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="toolbar">
+        <div class="logo">LOGIC.SYS</div>
+        <button class="btn" id="add-input" data-type="INPUT"> Toggle (Вход)</button>
+        <button class="btn" id="add-and" data-type="AND">AND (И)</button>
+        <button class="btn" id="add-or" data-type="OR">OR (ИЛИ)</button>
+        <button class="btn" id="add-not" data-type="NOT">NOT (НЕ)</button>
+        <button class="btn" id="add-output" data-type="OUTPUT">Лампочка (Выход)</button>
+        <button class="btn btn-clear" id="clear-board">Очистить</button>
+    </div>
+
+    <div id="workspace">
+        <svg id="svg-layer"></svg>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
